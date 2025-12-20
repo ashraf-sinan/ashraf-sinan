@@ -10,7 +10,7 @@ INSTRUCTIONS FOR ASHRAF SINAN:
 
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=2800&pause=2000&color=F75C7E&center=true&vCenter=true&width=800&lines=Hi+%F0%9F%91%8B+I'm+Ashraf+Sinan;AI+Engineer+%7C+Data+Engineer+%7C+Software+Developer;AWS+Cloud+Expert+%7C+Big+Data+Specialist;Building+Scalable+Systems+%40+Scale" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=2800&pause=2000&color=F75C7E&center=true&vCenter=true&width=800&lines=Hi+%F0%9F%91%8B+I'm+Ashraf+Sinan;+%7AI+Engineer+%7C+Data+Engineer+%7C+Software+Developer;AWS+Cloud+Expert+%7C+Big+Data+Specialist;Building+Scalable+Systems+%40+Scale" alt="Typing SVG" />
 
 ### AI Engineer | Data Engineer | AWS Cloud Specialist
 
