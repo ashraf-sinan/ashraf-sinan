@@ -12,6 +12,8 @@ INSTRUCTIONS FOR ASHRAF SINAN:
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=2800&pause=2000&color=F75C7E&center=true&vCenter=true&width=800&lines=Hi+%F0%9F%91%8B+I'm+Ashraf+Sinan;+%7AI+Engineer+%7C+Data+Engineer+%7C+Software+Developer;AWS+Cloud+Expert+%7C+Big+Data+Specialist;Building+Scalable+Systems+%40+Scale" alt="Typing SVG" />
 
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=3000&pause=1500&color=F75C7E&center=true&vCenter=true&width=940&lines=Hi+%F0%9F%91%8B+I'm+Ashraf;AI+Engineer;Data+Engineer;Software+Developer;AWS+Cloud+Expert;Big+Data+Specialist;Building+Scalable+Systems+%40+Scale" alt="Typing SVG" />
+
 ### AI Engineer | Data Engineer | AWS Cloud Specialist
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN)
@@ -24,67 +26,138 @@ INSTRUCTIONS FOR ASHRAF SINAN:
 
 ## 👨‍💻 About Me
 
-```python
-class AIEngineer:
-    def __init__(self):
-        self.name = "Ashraf Sinan"
-        self.roles = ["AI Engineer", "Data Engineer", "Software Developer"]
-        self.location = "Edinburgh, Scotland, UK"
-        self.education = {
-            "masters": "MSc Data Science & Software Engineering (Distinction 85.5%)",
-            "universities": ["University of St Andrews", "National University of Ireland"],
-            "bachelors": "BSc Computer Science (First Class Honours 83%)"
-        }
-        self.experience_years = 6
-        self.specializations = [
-            "Cloud-native systems on AWS",
-            "Large-scale data engineering pipelines",
-            "Computer vision applications",
-            "Distributed systems architecture"
-        ]
-        self.currently_exploring = [
-            "LLM fine-tuning and evaluation",
-            "Advanced computer vision techniques",
-            "Real-time ML inference at scale"
-        ]
+```cpp
+class AIEngineer : public DataAnalyst, public DataEngineer, public SoftwareEngineer {
+public:
+    std::string name = "Ashraf Sinan";
+    std::string location = "Edinburgh, Scotland, UK";
+    int experience_years = 6;
 
-    def say_hi(self):
-        print("Building intelligent systems that scale from gigabytes to petabytes!")
+    struct Education {
+        std::string bachelors = "BSc Computer Science (First Class Honours 83%)";
+        struct Masters {
+            std::string degree = "MSc Advanced System Dependability (Distinction 85.5%)";
+            std::string year1 = "Data Science @ University of St Andrews";
+            std::string year2 = "Software Engineering @ NUI Maynooth";
+        } masters;
+    } education;
 
-me = AIEngineer()
-me.say_hi()
+    std::vector<std::string> specializations = {
+        "High traffic, low latency Cloud-native systems on AWS",
+        "Large-scale data pipelines",
+        "Computer vision applications",
+        "Distributed systems architecture"
+    };
+
+    std::vector<std::string> currently_exploring = {
+        "LLM fine-tuning and evaluation",
+        "Advanced computer vision techniques",
+        "Real-time ML inference at scale"
+    };
+
+    void sayHi() {
+        std::cout << "Building intelligent systems that scale from gigabytes to petabytes!" << std::endl;
+    }
+};
+
+int main() {
+    AIEngineer me;
+    me.sayHi();
+    return 0;
+}
 ```
 
 - 🏢 **Focus:** AI Engineering, Data Engineering, and Cloud-Native Development
 - ☁️ **Cloud Expertise:** Deep AWS knowledge across computing, databases, storage, networking, and monitoring
 - 📊 **Scale:** Experience processing massive datasets with Apache Spark and distributed systems
-- 🎓 **Education:** Joint Masters with Distinction (85.5%) from St Andrews & NUI Maynooth
+- 🎓 **Education:** BSc Computer Science | MSc Advanced System Dependability (Data Science @ St Andrews, Software @ Maynooth)
 - 🔬 **Research:** Deep learning for biological image analysis (Marine Science Scotland partnership)
 - 🌍 **Background:** 6+ years building scalable systems across multiple domains
 - 🎯 **Impact:** Proven track record of optimizing large-scale systems and reducing operational costs
 
 ---
 
-## 🚀 What I'm Currently Working On
+## 🚀 Core Expertise
 
-```yaml
-active_projects:
-  - "Advancing computer vision applications for real-world problems"
-  - "Exploring LLM fine-tuning, training, and evaluation techniques"
-  - "Building scalable systems and data pipelines for AI/ML workflows"
-  - "Optimizing cloud-native architectures on AWS"
+<table>
+<tr>
+<td width="50%" valign="top">
 
-expertise:
-  - "Big Data Engineering with Apache Spark and distributed computing"
-  - "AWS Cloud Architecture and infrastructure design"
-  - "ETL pipeline development for ML model training"
-  - "Backend systems with Java, Python, and modern frameworks"
+### 📊 Big Data Engineering
+<p align="center">
+<img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white"/>
+<img src="https://img.shields.io/badge/Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black"/>
+<img src="https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white"/>
+</p>
 
-next_steps:
-  - "Deep dive into LLM training and fine-tuning methodologies"
-  - "Expand computer vision project portfolio"
-  - "Build end-to-end MLOps pipelines"
-```
+| | |
+|:--|:--|
+| ⚡ | Distributed data processing at petabyte scale |
+| 🔄 | Real-time & batch ETL pipeline development |
+| 📈 | Data lake & warehouse architecture |
+| 🗃️ | Parquet, Avro, Delta Lake formats |
+| 🌊 | Stream processing with Kafka & Kinesis |
+
+</td>
+<td width="50%" valign="top">
+
+### ☁️ AWS Cloud Architecture
+<p align="center">
+<img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+<img src="https://img.shields.io/badge/Serverless-FD5750?style=for-the-badge&logo=serverless&logoColor=white"/>
+<img src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white"/>
+</p>
+
+| | |
+|:--|:--|
+| 🖥️ | Lambda, ECS, Fargate, EC2 computing |
+| 🗄️ | DynamoDB, RDS, S3, ElastiCache |
+| 🌐 | API Gateway, NLB, VPC networking |
+| 📊 | CloudWatch, X-Ray observability |
+| 🔧 | Step Functions, EMR, Glue orchestration |
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🤖 AI & Machine Learning
+<p align="center">
+<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
+</p>
+
+| | |
+|:--|:--|
+| 👁️ | Computer vision & image segmentation |
+| 🧠 | Deep learning with CNNs, U-Net, YOLO |
+| 🔮 | LLM fine-tuning & evaluation |
+| 📚 | Transfer learning techniques |
+| 🚀 | Model deployment & MLOps |
+
+</td>
+<td width="50%" valign="top">
+
+### 🔧 DevOps & Quality Engineering
+<p align="center">
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
+<img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white"/>
+</p>
+
+| | |
+|:--|:--|
+| 🔄 | CI/CD pipelines & automation |
+| 📡 | Monitoring, alerting & observability |
+| 🧪 | Unit, Integration & E2E testing |
+| ⬛ | Black-box & regression testing |
+| 🐦 | Canary deployments & rollbacks |
+| 📊 | Load & performance testing |
+
+</td>
+</tr>
+</table>
 
 ---
 
